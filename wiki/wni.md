@@ -460,7 +460,7 @@
 応募：--　合格：２名　倍率：--倍
 合格者：
 [**青原桃香**](https://ja.wikipedia.org/wiki/%E9%9D%92%E5%8E%9F%E6%A1%83%E9%A6%99)　南山大学→安城七夕親善大使→会社員→WNI
-[**岡本結子リサ**](https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E7%B5%90%E5%AD%90%E3%83%AA%E3%82%B5)　青山学院大学→WNI
+[岡本結子リサ](https://ja.wikipedia.org/wiki/%E5%B2%A1%E6%9C%AC%E7%B5%90%E5%AD%90%E3%83%AA%E3%82%B5)　青山学院大学→WNI
 
 ## [ウェザーニュースキャスター採用 募集要項](https://jp.weathernews.com/news/50476/)
 応募期間：2025.01.03-2025.02.01
