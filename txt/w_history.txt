@@ -42196,7 +42196,7 @@
 🍘	11	ghzU_gaNNgw?t=795
 🍘		xZu2KHg2bPg?t=555
 🐹	8
-🐰	4	A9No_Az-B7w?t=2100
+	4	-
 	4	Kmv63VVyN4w?t=0
 2025-11-06
 	18	Kmv63VVyN4w?t=3600
@@ -42869,15 +42869,7 @@
 		zSWsxkzeK1Q?t=690
 🍑	11
 🦀	12	uNicyMpSKPM?t=705
-🐰	3	KX_omqVx4I8?t=600
-🐰		_DVhBYE_SAQ?t=0
-🐰		KX_omqVx4I8?t=4200
-🐰		_DVhBYE_SAQ?t=1785
-🐰		KX_omqVx4I8?t=6000
-🐰		_DVhBYE_SAQ?t=3585
-🐰		KX_omqVx4I8?t=7800
-🐰		zUjQBs6HvWA?t=7260
-🐰	2	KX_omqVx4I8?t=9600
+🐰	12	KX_omqVx4I8?t=600
 	4
 2025-12-15
 	4	KX_omqVx4I8?t=15000
@@ -48094,12 +48086,9 @@
 ⚔	12
 🍘	12	kS81qB9BZko?t=1725
 🐹	12	WXt7bSSjxw8?t=840
-🍙		eLZm9_0cdjk?t=135
-🍑		uy7Sh_9BOus?t=4635
-🍙	2	eLZm9_0cdjk?t=1935
+🍙	4	eLZm9_0cdjk?t=135
 2026-10-22
-🍑		uy7Sh_9BOus?t=7335
-	18	eLZm9_0cdjk?t=4635
+	19	eLZm9_0cdjk?t=3735
 		U1BVY8Vrbc4?t=945
 🐿	11
 🐿		a3-nChZ85V8?t=810
@@ -48931,12 +48920,9 @@
 🐨	11
 🐨		SUYlxi5_GKE?t=240
 🐰	4
-🍀		E6_H48mHINg?t=1875
-🍀		ae4oJoy50uQ?t=1005
-🍀	4	E6_H48mHINg?t=3675
-🐿	2	ae4oJoy50uQ?t=5505
-🍀	3	E6_H48mHINg?t=9075
-		QuMBDRZIqJs?t=2280
+🐰	8	KCTMUQnZpEE?t=345
+
+	3	QuMBDRZIqJs?t=480
 2026-12-15
 🐹		QuMBDRZIqJs?t=3180
 	18
@@ -48958,5 +48944,13 @@
 		t7V_1cCKqnQ?t=615
 🐡	11
 🐡		PFXrXOpgpsA?t=525
-🦉	12
-	52	-
+🦉	11
+🦉		8XoJuwZMKPA?t=1065
+🐿	11
+🐿		ySPcPVeojs0?t=855
+🐨	11
+🐨		HX5lorvPBhQ?t=1275
+🐹	12
+🍘	12	OQWF1wSjVFU?t=720
+
+	3	-
